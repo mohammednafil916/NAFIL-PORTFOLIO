@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nafil | Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <!------- JAVASCRIPT ------->
+  <script src="js/portfolio.js"> </script>
+
+
+  <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "wsJvuC-EcQFCPka7L",
+      });
+   })();
+</script>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Portfolio</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item">
+        <a class="nav-link active" href="#home">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#about">About</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#skills">Skills</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#projects">Projects</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#contact">Contact</a>
+      </li>
+    </ul>
+
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero d-flex align-items-center">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-md-6 text-white">
+        <h1>Hi, I'm <span class="highlight">Mohammed Nafil P</span></h1>
+        <h4 class="mt-2">Aspiring Flutter Developer</h4>
+
+        <p class="mt-3">
+          Self-motivated and passionate Flutter developer
+          who enjoys building clean, responsive, and user-friendly mobile applications.
+        </p>
+
+        <div class="hero-icons mt-3">
+          <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://in.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+
+        <a href="#projects" class="btn btn-primary mt-4">View Projects</a>
+      </div>
+
+      <div class="col-md-6 text-center">
+        <img src="images/WhatsApp Image 2026-02-18 at 10.44.29 AM.png" class="profile-img" alt="profile">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section light-bg">
+  <div class="container text-center">
+    <h2 class="section-title">About Me</h2>
+    <p class="mt-3">
+      I am a motivated Flutter Developer Intern at Bridgeon, currently focusing on learning and building modern cross-platform mobile applications using Flutter. I enjoy understanding how applications work and improving my development skills through hands-on practice. I also have a foundation in HTML, CSS, and JavaScript, which helped me understand core web development concepts and strengthen my programming logic.
+        <br>
+      Along with my internship, I am pursuing a Bachelor of Computer Applications (BCA) from Amity University. I am a self-learner who enjoys exploring new technologies and continuously improving step by step. My goal is to grow as a skilled Flutter Full Stack Developer and build impactful, user-friendly applications.
+    </p>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section dark-bg">
+  <div class="container text-center">
+    <h2 class="section-title text-white">Skills</h2>
+
+    <div class="row mt-4 g-4 justify-content-center">
+      <div class="col-4 col-md-2 skill-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png">
+        <p>HTML</p>
+      </div>
+      <div class="col-4 col-md-2 skill-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png">
+        <p>CSS</p>
+      </div>
+      <div class="col-4 col-md-2 skill-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png">
+        <p>JavaScript</p>
+      </div>
+      <div class="col-4 col-md-2 skill-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968672.png">
+        <p>Bootstrap</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section light-bg">
+  <div class="container">
+    <h2 class="section-title text-center">Projects</h2>
+
+    <div class="row mt-4 g-4">
+
+      <!-- Project Image 1 -->
+      <div class="col-md-6">
+        <div class="project-img-card">
+          <img src="images/NAVBAR Screenshot 2026-02-21 123128.png" alt="Project 1">
+        </div>
+      </div>
+
+      <!-- Project Image 2 -->
+      <div class="col-md-6">
+        <div class="project-img-card">
+          <img src="images/CLONE WEBSITE Screenshot 2026-02-21 123249.png" alt="Project 2">
+        </div>
+      </div>
+
+      <!-- Project Image 3 -->
+      <div class="col-md-6">
+        <div class="project-img-card">
+          <img src="images/PORTFOLIO Screenshot 2026-03-06 134818.png" alt="Project 2">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section dark-bg">
+  <div class="container">
+    <h2 class="section-title text-center text-white">Contact Me</h2>
+
+    <div class="row justify-content-center mt-4">
+      <div class="col-md-8">
+        <form class="contact-form">
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+            </div>
+
+            <div class="col-md-6">
+              <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+            </div>
+
+            <div class="col-12">
+              <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+
+            <div class="col-12 text-center">
+              <button type="submit" class="btn btn-primary px-5 mt-3" onclick="sendMail()">
+                Send Message
+              </button>
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!------------ FOOTER ----------->
+<footer class="text-center py-2">
+<p>© 2026 MOHAMMED NAFIL | All Rights Reserved</p>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

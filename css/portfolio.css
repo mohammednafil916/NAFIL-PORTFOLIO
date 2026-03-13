@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  background: #190f2a;
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #0f172a, #1e293b);
+  padding-top: 80px;
+}
+
+.highlight {
+  color: #38bdf8;
+}
+
+.profile-img {
+  width: 280px;
+  border-radius: 50%;
+  box-shadow: 0 0 30px rgba(56,189,248,0.6);
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Hero Icons */
+.hero-icons a {
+  color: white;
+  font-size: 30px;
+  margin-right: 20px;
+  transition: 0.3s;
+}
+
+.hero-icons a:hover {
+  color: #38bdf8;
+}
+
+/* Sections */
+.section {
+  padding: 80px 20px;
+}
+
+.light-bg {
+  background: #f8fafc;
+}
+
+.dark-bg {
+  background: #0f172a;
+}
+
+.section-title {
+  font-weight: 700;
+}
+
+/* Skills */
+.skill-box {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+.skill-box img {
+  width: 50px;
+}
+
+.skill-box p {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.skill-box:hover {
+  transform: translateY(-8px);
+}
+
+/* Project Images */
+.project-img-card {
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transition: 0.4s;
+}
+
+.project-img-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.project-img-card:hover img {
+  transform: scale(1.08);
+}
+
+
+/* Contact Section */
+.contact-form .form-control {
+  background: #1e293b;
+  border: none;
+  color: white;
+  padding: 15px;
+}
+
+.contact-form .form-control::placeholder {
+  color: #94a3b8;
+}
+
+.contact-form .form-control:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #38bdf8;
+  background: #1e293b;
+  color: white;
+}
+
+/* Footer Section */
+
+footer{
+    background:#1e293b;
+    color: rgb(240, 233, 225);
+}
+
+
+
+
+/* Animation */
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+
